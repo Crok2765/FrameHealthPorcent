@@ -79,7 +79,7 @@ Los valores numéricos se escriben directamente en su casilla y se aplican con *
 | `/fhp dh` · `/fhp dk` · `/fhp original` | Cambiar el estilo del Player |
 | `/fhp move` · `/fhp lock` | Desbloquear / bloquear frames |
 | `/fhp reset` | Restablecer posiciones y escalas |
-| `/fhp borde prueba` · `/fhp borde X Y` | Ver / mover el borde de combate |
+| `/fhp borde prueba` | Ver / mover el borde de combate |
 | `/fhpscale player\|target\|focus\|tot X` | Escala de cada frame |
 | `/fhp help` | Lista de comandos |
 
