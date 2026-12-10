@@ -3,9 +3,9 @@
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Lua](https://img.shields.io/badge/Lua-5.1-2C2D72)
 
-![Frame Health/Porcent](images/banner.png)
-
 # Frame Health/Porcent
+<img width="1000" height="300" alt="banner" src="https://github.com/user-attachments/assets/3e69ee98-9e1a-40cf-8d46-e01361f46520" />
+
 
 ## 📖 Descripción
 
@@ -40,22 +40,19 @@ Todo se configura desde un panel dentro del juego, sin necesidad de comandos.
 
 ### 🎨 Estilos del Player
 
-![Estilos DH y DK](images/estilos.png)
+<img width="1372" height="346" alt="estilos" src="https://github.com/user-attachments/assets/dad14a16-b1a6-492b-a407-26c355693d01" />
 
 ### 🔥 Borde de combate
 
 En combate el marco se rodea de un brillo con la forma exacta del estilo. Si tienes amenaza sobre un enemigo, toma el color de amenaza de Blizzard (amarillo, naranja o rojo).
 
-![Borde de combate](images/borde_combate.png)
-
+<img width="1372" height="346" alt="borde_combate" src="https://github.com/user-attachments/assets/67acf2db-5b81-4e99-b3e4-42e90d91b608" />
 ### 🔢 Formatos de texto
 
-![Formatos de texto](images/formatos.png)
-
+<img width="2068" height="346" alt="formatos" src="https://github.com/user-attachments/assets/ce8fff6a-156d-4390-a30a-0fa5fa455d0a" />
 ### ⚡ Recursos y descanso
 
-![Recursos y descanso](images/recursos.png)
-
+<img width="2068" height="346" alt="recursos" src="https://github.com/user-attachments/assets/61ddbc20-915d-4839-a72b-de7ef5734171" />
 ---
 
 ## ⚙️ Panel de Opciones
@@ -82,9 +79,6 @@ Los valores numéricos se escriben directamente en su casilla y se aplican con *
 | `/fhp dh` · `/fhp dk` · `/fhp original` | Cambiar el estilo del Player |
 | `/fhp move` · `/fhp lock` | Desbloquear / bloquear frames |
 | `/fhp reset` | Restablecer posiciones y escalas |
-| `/fhp texto completo` · `corto` · `porcentaje` | Formato del texto |
-| `/fhp altura X` | Subir / bajar los textos de las barras |
-| `/fhp barras X` | Subir / bajar las barras del Player (DH/DK) |
 | `/fhp borde prueba` · `/fhp borde X Y` | Ver / mover el borde de combate |
 | `/fhpscale player\|target\|focus\|tot X` | Escala de cada frame |
 | `/fhp help` | Lista de comandos |
