@@ -2,7 +2,7 @@
 ## Interface: 30300
 ## Notes: |cff69ccf0Scala de Frame Player/Target/Focus-----Target/Focus ####/%
 ## Author: Crok
-## Version: 1.2.0
-## SavedVariables: FrameHealthPorcentDB
+## Version: 1.9.3
+## SavedVariables: FrameHealthPorcentDB, FrameHealthPorcentProfiles
 
 FrameHealthPorcent.lua
